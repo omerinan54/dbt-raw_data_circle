@@ -1,0 +1,5 @@
+version: 2
+
+models:
+  - name: cc_parcel
+  - name: cc_parcel_product

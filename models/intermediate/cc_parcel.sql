@@ -1,7 +1,7 @@
 WITH agg_parcel_product AS(
     SELECT
          parcel_id
-       , COUNT(model_mame) AS nb_model
+       , COUNT(model_name) AS nb_model
        , SUM(quantity)     as qty
     FROM {{ ref("stg_raw__parcel_product")}}
     GROUP BY parcel_id     
