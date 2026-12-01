@@ -176,6 +176,6 @@ dbt-raw_data_circle/
 
 ## 👤 İletişim
 
-- **Geliştirici:** `[Omer Faruk Inan]`
+- **Geliştirici:** Omer Faruk Inan
 - **GitHub:** [omerinan54](https://github.com/omerinan54)
-- **LinkedIn:** `[www.linkedin.com/in/omerfarukinan]`
+- **LinkedIn:** [omerfarukinan](www.linkedin.com/in/omerfarukinan)
