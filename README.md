@@ -178,4 +178,4 @@ dbt-raw_data_circle/
 
 - **Geliştirici:** Omer Faruk Inan
 - **GitHub:** [omerinan54](https://github.com/omerinan54)
-- **LinkedIn:** [omerfarukinan](www.linkedin.com/in/omerfarukinan)
+- **LinkedIn:** [omerfarukinan](https://www.linkedin.com/in/omerfarukinan)
